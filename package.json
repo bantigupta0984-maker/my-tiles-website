@@ -1,6 +1,33 @@
 {
   "dependencies": {
     "bootstrap": "^5.3.9",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8"
+  },
+  "name": "reactproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bantigupta0984-maker/my-tiles-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bantigupta0984-maker/my-tiles-website/issues"
+  },
+  "homepage": "https://github.com/bantigupta0984-maker/my-tiles-website#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.15",
+    "vite": "^8.4.6"
   }
 }
